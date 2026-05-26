@@ -1,0 +1,104 @@
+{
+  "project_name": "DilSe",
+  "domain": "Premium Dating & Matrimonial (Rishta)",
+  "theme": "dark",
+  "archetype": "Archetype 5 (Luxury) + Neon Accents",
+  "rationale": "The platform requires a high-end, cinematic luxury feel (dark mode) infused with high-energy neon pink, purple, and orange to appeal to modern premium dating aesthetics, specifically referencing Muzmatch/Bumble premium experiences.",
+  "colors": {
+    "background": {
+      "base": "#09090b",
+      "surface_glass": "rgba(255, 255, 255, 0.03)",
+      "surface_solid": "#18181b",
+      "surface_elevated": "#27272a"
+    },
+    "accents": {
+      "primary_pink": "#FF2A85",
+      "primary_purple": "#8B5CF6",
+      "primary_orange": "#FF7A00",
+      "gradient_match": "bg-gradient-to-r from-[#FF2A85] via-[#8B5CF6] to-[#FF7A00]"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A",
+      "inverse": "#000000"
+    },
+    "borders": {
+      "glass": "rgba(255, 255, 255, 0.1)",
+      "subtle": "#27272a",
+      "neon_pink": "rgba(255, 42, 133, 0.4)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-tight text-white",
+      "h3": "text-xl sm:text-2xl font-medium text-zinc-100",
+      "body": "text-base leading-relaxed text-zinc-400",
+      "small_label": "text-xs font-bold uppercase tracking-[0.2em] text-zinc-500"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing Philosophy. Use p-6, p-8, and p-12 for breathing room. Mobile-first grids.",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "cards": "rounded-2xl md:rounded-3xl",
+    "buttons": "rounded-full px-8 py-3 font-semibold",
+    "containers": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+  },
+  "surfaces_and_materials": {
+    "glassmorphism_card": "bg-white/5 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.5)]",
+    "premium_glow_card": "bg-[#09090b] border border-[#FF2A85]/30 shadow-[0_0_24px_rgba(255,42,133,0.15)] relative overflow-hidden",
+    "solid_admin_card": "bg-[#18181b] border border-zinc-800 rounded-xl"
+  },
+  "interactive_states": {
+    "hover": "hover:-translate-y-1 hover:shadow-lg transition-all duration-300",
+    "focus": "focus:outline-none focus:ring-2 focus:ring-[#FF2A85] focus:ring-offset-2 focus:ring-offset-[#09090b]",
+    "button_primary": "bg-gradient-to-r from-[#FF2A85] to-[#8B5CF6] text-white hover:opacity-90 hover:shadow-[0_0_20px_rgba(255,42,133,0.4)] transition-all duration-300"
+  },
+  "components": {
+    "forms": "Use highly customized Shadcn UI forms. Inputs: bg-white/5 border border-white/10 rounded-xl text-white focus:border-[#FF2A85].",
+    "swipe_cards": "Use framer-motion for swipe effects. Height limit max-h-[70vh] on mobile to prevent blocking. Overlay text with bg-gradient-to-t from-black/80 to-transparent for contrast.",
+    "badges": "Verification/Wali Badges should use backdrop-blur + 1px border. e.g. bg-emerald-500/10 border-emerald-500/20 text-emerald-400.",
+    "navigation": "Crystal Glass Sticky Header: fixed top-0 w-full z-50 bg-black/40 backdrop-blur-xl border-b border-white/10."
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/bc739516-9fd6-4c7d-96f9-bf905cacf0fb/images/7ab4792d17c56eda8d6b70bc39ce30c7fce03055af80f49c232667773fe00542.png",
+      "description": "Abstract dark luxury background with glowing neon pink, purple, and orange light leaks. Use as main landing page hero background with a 60% black overlay."
+    },
+    "premium_crown": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/bc739516-9fd6-4c7d-96f9-bf905cacf0fb/images/75702a471b04dcfb98050018fc1918663e3628e26cee8d72088a7f4d2df67a9f.png",
+      "description": "3D stylized premium crown icon, glowing neon pink and gold. Use in the Premium Membership section and Subscription upgrade cards."
+    },
+    "female_profiles": [
+      "https://images.unsplash.com/photo-1761125135357-99cbe52a6271?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxzb3V0aCUyMGFzaWFuJTIwd29tYW4lMjBwb3J0cmFpdCUyMHNtaWxpbmd8ZW58MHx8fHwxNzc5NzM0OTcxfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1771507213365-c6047b40e2e1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwyfHxzb3V0aCUyMGFzaWFuJTIwd29tYW4lMjBwb3J0cmFpdCUyMHNtaWxpbmd8ZW58MHx8fHwxNzc5NzM0OTcxfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1759840278471-462cf3fcebd3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxzb3V0aCUyMGFzaWFuJTIwd29tYW4lMjBwb3J0cmFpdCUyMHNtaWxpbmd8ZW58MHx8fHwxNzc5NzM0OTcxfDA&ixlib=rb-4.1.0&q=85"
+    ],
+    "male_profiles": [
+      "https://images.unsplash.com/photo-1616434116710-c45ce99c1a77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwzfHxzb3V0aCUyMGFzaWFuJTIwbWFuJTIwcG9ydHJhaXQlMjBjb25maWRlbnR8ZW58MHx8fHwxNzc5NzM0OTcxfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1557862921-37829c790f19?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwxfHxzb3V0aCUyMGFzaWFuJTIwbWFuJTIwcG9ydHJhaXQlMjBjb25maWRlbnR8ZW58MHx8fHwxNzc5NzM0OTcxfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1503443207922-dff7d543fd0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHw0fHxzb3V0aCUyMGFzaWFuJTIwbWFuJTIwcG9ydHJhaXQlMjBjb25maWRlbnR8ZW58MHx8fHwxNzc5NzM0OTcxfDA&ixlib=rb-4.1.0&q=85"
+    ]
+  },
+  "testing": {
+    "required_attributes": "All interactive and key informational elements MUST include a data-testid attribute.",
+    "convention": "kebab-case, role-based. e.g., data-testid='login-submit-button', data-testid='dating-mode-toggle', data-testid='swipe-like-button'."
+  },
+  "instructions_to_main_agent": [
+    "You are building 'DilSe', a hybrid dating and matrimonial application.",
+    "All React code should be in .jsx or .js files, NOT .tsx.",
+    "Implement glassmorphism rigorously: Use `bg-white/5 backdrop-blur-xl border border-white/10` for primary UI cards.",
+    "For typography, import Outfit and Manrope from Google Fonts in index.css. Apply Outfit to headings and Manrope to body.",
+    "Use framer-motion for smooth swipe card animations and page transitions. Avoid rigid structural jumps.",
+    "Integrate Lucide-react for standard UI icons, but consider using Phosphor icons for a more premium, duotone feel where applicable.",
+    "Admin Dashboard should use a denser grid system (control room bento grid) with solid backgrounds to differentiate from the consumer-facing app.",
+    "Ensure every interactive element (button, link, form, modal toggle, tab) has a `data-testid` attribute.",
+    "Implement Dual Mode (Dating vs Rishta): In Rishta mode, blur private photos, emphasize family details and Wali approval badges. In Dating mode, focus on full-screen swipeable photos and quick stats.",
+    "Audio waveforms for 'Voice Intros' should use neon gradients."
+  ]
+}
