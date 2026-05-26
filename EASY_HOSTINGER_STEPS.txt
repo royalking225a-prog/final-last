@@ -1,0 +1,25 @@
+DilSe Full Patched Project
+
+I applied:
+1. Frontend api.js replacement
+2. Frontend HeroSlider.jsx replacement
+3. AdminHeroTab.jsx added
+4. AdminPage.jsx hero tab integration attempt
+5. Backend server.py CORS/cookie/hero APIs/index patches
+
+Now you need:
+1. Open backend/.env and add your real domains:
+   CORS_ORIGINS=https://yourdomain.com,https://www.yourdomain.com
+   ENV=production
+
+2. Open frontend/.env.production and set:
+   REACT_APP_BACKEND_URL=https://api.yourdomain.com
+
+3. Build frontend:
+   cd frontend
+   yarn install
+   yarn build
+
+4. Upload frontend/build contents to Hostinger public_html.
+
+5. Restart Python app in Hostinger hPanel.
